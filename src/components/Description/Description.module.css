@@ -1,0 +1,16 @@
+.wrapper {
+    display: grid;
+    gap: 8px;
+  }
+  
+  .title {
+    margin: 0;
+    font-size: 32px;
+    color: black;
+  }
+  
+  .text {
+    margin: 0;
+    color: #666;
+  }
+  

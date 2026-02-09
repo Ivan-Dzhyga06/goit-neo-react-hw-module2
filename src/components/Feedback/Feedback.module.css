@@ -1,0 +1,23 @@
+.wrapper {
+    margin-top: 16px;
+    padding: 16px;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    background: white;
+    max-width: 520px;
+  }
+  
+  .title {
+    margin: 0 0 10px;
+    color: black;
+  }
+  
+  .list {
+    color: black;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 6px;
+  }
+  
